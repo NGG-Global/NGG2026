@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2026 בנירם גיתן</title>
+<meta name="description" content="הכתבות, האירועים והשיחות של קבוצת נירם גיתן משנת 2026, במקום אחד.">
+<meta property="og:title" content="2026 בנירם גיתן">
+<meta property="og:description" content="הכתבות, האירועים והשיחות שלנו מהשנה, במקום אחד.">
+<link rel="icon" href="assets/ngg-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="hero">
+ <div class="wrap top">
+  <img src="assets/ngg-logo.png" alt="NGG, קבוצת נירם גיתן" width="160" height="187">
+  <a href="https://www.nggconsult.com/he/" target="_blank" rel="noopener">לאתר נירם גיתן</a>
+ </div>
+ <div class="wrap intro">
+  <h1>2026 בנירם גיתן</h1>
+  <p>הכתבות, האירועים והשיחות שלנו מהשנה, על מסלול אחד. גררו אותו כדי לנוע בזמן.</p>
+ </div>
+ <div class="stage" id="stage">
+  <svg id="back" aria-hidden="true"></svg>
+  <div class="digits" aria-hidden="true"><span>2026</span></div>
+  <svg id="front" aria-hidden="true"></svg>
+ </div>
+ <div class="wrap">
+  <div class="plate">
+   <button id="prev" aria-label="הפריט הקודם בזמן"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+   <div class="now" id="now"></div>
+   <button id="next" aria-label="הפריט הבא בזמן"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+  </div>
+  <div class="sr" id="live" aria-live="polite"></div>
+ </div>
+</header>
+
+<nav class="bar" aria-label="סינון התכנים">
+ <div class="wrap">
+  <div class="chips" id="chips"></div>
+  <input id="q" type="search" placeholder="חיפוש לפי שם או נושא" aria-label="חיפוש לפי שם או נושא" autocomplete="off">
+ </div>
+</nav>
+<main class="index"><div class="wrap" id="list"></div></main>
+
+<footer class="end"><div class="wrap">
+ <h2>נתראה ב-2027</h2>
+ <a href="https://www.nggconsult.com/he/" target="_blank" rel="noopener">להמשך היכרות עם נירם גיתן</a>
+</div></footer>
+
+<script src="content.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
